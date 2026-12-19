@@ -37,7 +37,7 @@ jq -r '
   map(
     "<li>" +
     (if .archived then "<span class=\"badge\">archived</span> " else "" end) +
-    "<a href=\"" + (.html_url | @html) + "\"><strong>" + (.name | @html) + "</strong></a>" +
+    "<a class=\"repo\" href=\"" + (.html_url | @html) + "\">" + (.name | @html) + "</a>" +
     (if (.description // "") != "" then
       "<p class=\"desc\">" + (.description | @html) + "</p>"
     else "" end) +
